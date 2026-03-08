@@ -1493,3 +1493,133 @@ Node.js v22.14.0
 [32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/login, POST} route[39m[38;5;3m +0ms[39m
 [32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +8ms[39m
 🚀 Backend running at http://localhost:3001
+[2J[3J[H[[90m6:57:59 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m6:57:59 PM[0m] Found 0 errors. Watching for file changes.
+
+[2J[3J[H[[90m6:58:04 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m6:58:04 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 7584  - [39m03/08/2026, 6:58:05 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 7584  - [39m03/08/2026, 6:58:05 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +13ms[39m
+[32m[Nest] 7584  - [39m03/08/2026, 6:58:05 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 7584  - [39m03/08/2026, 6:58:05 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 7584  - [39m03/08/2026, 6:58:05 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 7584  - [39m03/08/2026, 6:58:05 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 7584  - [39m03/08/2026, 6:58:05 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 7584  - [39m03/08/2026, 6:58:05 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[31m[Nest] 7584  - [39m03/08/2026, 6:58:06 PM [31m  ERROR[39m [38;5;3m[MongooseModule] [39m[31mUnable to connect to the database. Retrying (1)...[39m
+MongoServerError: bad auth : authentication failed
+    at Connection.sendCommand (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connection.ts:557:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Connection.command (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connection.ts:627:22)
+    at async continueScramConversation (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:187:13)
+    at async executeScram (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:114:3)
+    at async ScramSHA1.auth (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:60:12)
+    at async performInitialHandshake (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connect.ts:164:7)
+    at async connect (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connect.ts:43:5)
+[31m[Nest] 7584  - [39m03/08/2026, 6:58:09 PM [31m  ERROR[39m [38;5;3m[MongooseModule] [39m[31mUnable to connect to the database. Retrying (2)...[39m
+MongoServerError: bad auth : authentication failed
+    at Connection.sendCommand (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connection.ts:557:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Connection.command (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connection.ts:627:22)
+    at async continueScramConversation (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:187:13)
+    at async executeScram (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:114:3)
+    at async ScramSHA1.auth (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:60:12)
+    at async performInitialHandshake (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connect.ts:164:7)
+    at async connect (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connect.ts:43:5)
+[31m[Nest] 7584  - [39m03/08/2026, 6:58:13 PM [31m  ERROR[39m [38;5;3m[MongooseModule] [39m[31mUnable to connect to the database. Retrying (3)...[39m
+MongoServerError: bad auth : authentication failed
+    at Connection.sendCommand (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connection.ts:557:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Connection.command (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connection.ts:627:22)
+    at async continueScramConversation (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:187:13)
+    at async executeScram (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:114:3)
+    at async ScramSHA1.auth (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:60:12)
+    at async performInitialHandshake (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connect.ts:164:7)
+    at async connect (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connect.ts:43:5)
+[31m[Nest] 7584  - [39m03/08/2026, 6:58:17 PM [31m  ERROR[39m [38;5;3m[MongooseModule] [39m[31mUnable to connect to the database. Retrying (4)...[39m
+MongoServerError: bad auth : authentication failed
+    at Connection.sendCommand (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connection.ts:557:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Connection.command (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connection.ts:627:22)
+    at async continueScramConversation (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:187:13)
+    at async executeScram (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:114:3)
+    at async ScramSHA1.auth (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:60:12)
+    at async performInitialHandshake (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connect.ts:164:7)
+    at async connect (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connect.ts:43:5)
+[31m[Nest] 7584  - [39m03/08/2026, 6:58:21 PM [31m  ERROR[39m [38;5;3m[MongooseModule] [39m[31mUnable to connect to the database. Retrying (5)...[39m
+MongoServerError: bad auth : authentication failed
+    at Connection.sendCommand (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connection.ts:557:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Connection.command (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connection.ts:627:22)
+    at async continueScramConversation (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:187:13)
+    at async executeScram (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:114:3)
+    at async ScramSHA1.auth (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:60:12)
+    at async performInitialHandshake (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connect.ts:164:7)
+    at async connect (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connect.ts:43:5)
+[31m[Nest] 7584  - [39m03/08/2026, 6:58:25 PM [31m  ERROR[39m [38;5;3m[MongooseModule] [39m[31mUnable to connect to the database. Retrying (6)...[39m
+MongoServerError: bad auth : authentication failed
+    at Connection.sendCommand (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connection.ts:557:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Connection.command (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connection.ts:627:22)
+    at async continueScramConversation (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:187:13)
+    at async executeScram (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:114:3)
+    at async ScramSHA1.auth (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:60:12)
+    at async performInitialHandshake (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connect.ts:164:7)
+    at async connect (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connect.ts:43:5)
+[31m[Nest] 7584  - [39m03/08/2026, 6:58:28 PM [31m  ERROR[39m [38;5;3m[MongooseModule] [39m[31mUnable to connect to the database. Retrying (7)...[39m
+MongoServerError: bad auth : authentication failed
+    at Connection.sendCommand (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connection.ts:557:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Connection.command (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connection.ts:627:22)
+    at async continueScramConversation (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:187:13)
+    at async executeScram (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:114:3)
+    at async ScramSHA1.auth (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:60:12)
+    at async performInitialHandshake (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connect.ts:164:7)
+    at async connect (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connect.ts:43:5)
+[31m[Nest] 7584  - [39m03/08/2026, 6:58:32 PM [31m  ERROR[39m [38;5;3m[MongooseModule] [39m[31mUnable to connect to the database. Retrying (8)...[39m
+MongoServerError: bad auth : authentication failed
+    at Connection.sendCommand (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connection.ts:557:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Connection.command (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connection.ts:627:22)
+    at async continueScramConversation (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:187:13)
+    at async executeScram (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:114:3)
+    at async ScramSHA1.auth (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:60:12)
+    at async performInitialHandshake (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connect.ts:164:7)
+    at async connect (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connect.ts:43:5)
+[31m[Nest] 7584  - [39m03/08/2026, 6:58:36 PM [31m  ERROR[39m [38;5;3m[MongooseModule] [39m[31mUnable to connect to the database. Retrying (9)...[39m
+MongoServerError: bad auth : authentication failed
+    at Connection.sendCommand (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connection.ts:557:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Connection.command (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connection.ts:627:22)
+    at async continueScramConversation (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:187:13)
+    at async executeScram (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:114:3)
+    at async ScramSHA1.auth (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/auth/scram.ts:60:12)
+    at async performInitialHandshake (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connect.ts:164:7)
+    at async connect (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/mongodb/src/cmap/connect.ts:43:5)
+[31m[Nest] 7584  - [39m03/08/2026, 6:58:36 PM [31m  ERROR[39m [38;5;3m[ExceptionHandler] [39mMongoServerError: bad auth : authentication failed
+    at Connection.sendCommand [90m(/Users/anmolsharma/Documents/Projects/Poster_app/backend/[39mnode_modules/[4mmongodb[24m/src/cmap/connection.ts:557:17[90m)[39m
+[90m    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)[39m
+    at async Connection.command [90m(/Users/anmolsharma/Documents/Projects/Poster_app/backend/[39mnode_modules/[4mmongodb[24m/src/cmap/connection.ts:627:22[90m)[39m
+    at async continueScramConversation [90m(/Users/anmolsharma/Documents/Projects/Poster_app/backend/[39mnode_modules/[4mmongodb[24m/src/cmap/auth/scram.ts:187:13[90m)[39m
+    at async executeScram [90m(/Users/anmolsharma/Documents/Projects/Poster_app/backend/[39mnode_modules/[4mmongodb[24m/src/cmap/auth/scram.ts:114:3[90m)[39m
+    at async ScramSHA1.auth [90m(/Users/anmolsharma/Documents/Projects/Poster_app/backend/[39mnode_modules/[4mmongodb[24m/src/cmap/auth/scram.ts:60:12[90m)[39m
+    at async performInitialHandshake [90m(/Users/anmolsharma/Documents/Projects/Poster_app/backend/[39mnode_modules/[4mmongodb[24m/src/cmap/connect.ts:164:7[90m)[39m
+    at async connect [90m(/Users/anmolsharma/Documents/Projects/Poster_app/backend/[39mnode_modules/[4mmongodb[24m/src/cmap/connect.ts:43:5[90m)[39m {
+  errorLabelSet: Set(2) {
+    [32m'HandshakeError'[39m,
+    [32m'ResetPool'[39m
+  },
+  errorResponse: {
+    ok: [33m0[39m,
+    errmsg: [32m'bad auth : authentication failed'[39m,
+    code: [33m8000[39m,
+    codeName: [32m'AtlasError'[39m
+  },
+  ok: [33m0[39m,
+  code: [33m8000[39m,
+  codeName: [32m'AtlasError'[39m,
+  connectionGeneration: [33m0[39m
+}
