@@ -1,0 +1,1495 @@
+
+> backend@0.0.1 start:dev
+> nest start --watch
+
+[2J[3J[H[[90m12:57:30 PM[0m] Starting compilation in watch mode...
+
+[[90m12:57:31 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +15ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseCoreModule dependencies initialized[39m[38;5;3m +9ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSchedulerModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mImagesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmployeesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEmployeesController {/api/employees}:[39m[38;5;3m +2ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/upcoming-events, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/import-csv, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-bulk-email, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-reminders, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mImagesController {/api/images}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/download/:employeeId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2931  - [39m03/08/2026, 12:57:31 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +6ms[39m
+🚀 Backend running at http://localhost:3001
+[2J[3J[H[[90m12:57:50 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m12:57:50 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +15ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseCoreModule dependencies initialized[39m[38;5;3m +9ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSchedulerModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mImagesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmployeesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEmployeesController {/api/employees}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/upcoming-events, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/import-csv, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-bulk-email, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-reminders, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mImagesController {/api/images}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/download/:employeeId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +5ms[39m
+[31m[Nest] 2951  - [39m03/08/2026, 12:57:51 PM [31m  ERROR[39m [38;5;3m[NestApplication] [39m[31mError: listen EADDRINUSE: address already in use :::3001[39m[38;5;3m +1ms[39m
+node:net:1937
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1937:16)
+    at listenInCluster (node:net:1994:12)
+    at Server.listen (node:net:2099:7)
+    at ExpressAdapter.listen (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/@nestjs/platform-express/adapters/express-adapter.js:127:32)
+    at /Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/@nestjs/core/nest-application.js:188:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/@nestjs/core/nest-application.js:178:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async bootstrap (/Users/anmolsharma/Documents/Projects/Poster_app/backend/src/main.ts:28:3) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v22.14.0
+[2J[3J[H[[90m12:58:39 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m12:58:39 PM[0m] Found 0 errors. Watching for file changes.
+
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module './employee.schema'
+Require stack:
+- /Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/employees/employees.service.js
+- /Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/employees/employees.controller.js
+- /Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/employees/employees.module.js
+- /Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/app.module.js
+- /Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/main.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Function._load (node:internal/modules/cjs/loader:1055:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Module.require (node:internal/modules/cjs/loader:1311:12)
+    at require (node:internal/modules/helpers:136:16)
+    at Object.<anonymous> (/Users/anmolsharma/Documents/Projects/Poster_app/backend/src/employees/employees.service.ts:4:1)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/employees/employees.service.js',
+    '/Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/employees/employees.controller.js',
+    '/Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/employees/employees.module.js',
+    '/Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/app.module.js',
+    '/Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/main.js'
+  ]
+}
+
+Node.js v22.14.0
+[2J[3J[H[[90m12:59:34 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m12:59:35 PM[0m] Found 0 errors. Watching for file changes.
+
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module './employee.schema'
+Require stack:
+- /Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/employees/employees.service.js
+- /Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/employees/employees.controller.js
+- /Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/employees/employees.module.js
+- /Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/app.module.js
+- /Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/main.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Function._load (node:internal/modules/cjs/loader:1055:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Module.require (node:internal/modules/cjs/loader:1311:12)
+    at require (node:internal/modules/helpers:136:16)
+    at Object.<anonymous> (/Users/anmolsharma/Documents/Projects/Poster_app/backend/src/employees/employees.service.ts:4:1)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/employees/employees.service.js',
+    '/Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/employees/employees.controller.js',
+    '/Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/employees/employees.module.js',
+    '/Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/app.module.js',
+    '/Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/main.js'
+  ]
+}
+
+Node.js v22.14.0
+[2J[3J[H[[90m1:00:01 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m1:00:01 PM[0m] Found 0 errors. Watching for file changes.
+
+node:internal/modules/cjs/loader:1228
+  throw err;
+  ^
+
+Error: Cannot find module './employee.schema'
+Require stack:
+- /Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/employees/employees.service.js
+- /Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/employees/employees.controller.js
+- /Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/employees/employees.module.js
+- /Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/app.module.js
+- /Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/main.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Function._load (node:internal/modules/cjs/loader:1055:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Module.require (node:internal/modules/cjs/loader:1311:12)
+    at require (node:internal/modules/helpers:136:16)
+    at Object.<anonymous> (/Users/anmolsharma/Documents/Projects/Poster_app/backend/src/employees/employees.service.ts:4:1)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/employees/employees.service.js',
+    '/Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/employees/employees.controller.js',
+    '/Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/employees/employees.module.js',
+    '/Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/app.module.js',
+    '/Users/anmolsharma/Documents/Projects/Poster_app/backend/dist/src/main.js'
+  ]
+}
+
+Node.js v22.14.0
+[2J[3J[H[[90m1:03:17 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m1:03:18 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +17ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseCoreModule dependencies initialized[39m[38;5;3m +10ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSchedulerModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mImagesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmployeesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEmployeesController {/api/employees}:[39m[38;5;3m +2ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/upcoming-events, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, DELETE} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/import-csv, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-bulk-email, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-reminders, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mImagesController {/api/images}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/download/:employeeId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +2ms[39m
+[31m[Nest] 3147  - [39m03/08/2026, 1:03:18 PM [31m  ERROR[39m [38;5;3m[NestApplication] [39m[31mError: listen EADDRINUSE: address already in use :::3001[39m[38;5;3m +1ms[39m
+node:net:1937
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1937:16)
+    at listenInCluster (node:net:1994:12)
+    at Server.listen (node:net:2099:7)
+    at ExpressAdapter.listen (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/@nestjs/platform-express/adapters/express-adapter.js:127:32)
+    at /Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/@nestjs/core/nest-application.js:188:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/@nestjs/core/nest-application.js:178:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async bootstrap (/Users/anmolsharma/Documents/Projects/Poster_app/backend/src/main.ts:28:3) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v22.14.0
+[2J[3J[H[[90m1:03:19 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m1:03:20 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +15ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseCoreModule dependencies initialized[39m[38;5;3m +8ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSchedulerModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mImagesModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmployeesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEmployeesController {/api/employees}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/upcoming-events, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/import-csv, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-bulk-email, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-reminders, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mImagesController {/api/images}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/download/:employeeId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3175  - [39m03/08/2026, 1:03:20 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +2ms[39m
+🚀 Backend running at http://localhost:3001
+[2J[3J[H[[90m1:03:20 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m1:03:21 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +16ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseCoreModule dependencies initialized[39m[38;5;3m +8ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSchedulerModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mImagesModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmployeesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEmployeesController {/api/employees}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, GET} route[39m[38;5;3m +2ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/upcoming-events, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, DELETE} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/import-csv, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-bulk-email, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-reminders, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mImagesController {/api/images}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/download/:employeeId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/login, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:21 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +26ms[39m
+🚀 Backend running at http://localhost:3001
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:30 PM [32m    LOG[39m [38;5;3m[SchedulerService] [39m[32mRunning daily scheduler tasks (Checking for reminders & carry-forward)...[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:30 PM [32m    LOG[39m [38;5;3m[SchedulerService] [39m[32mDaily reminder check complete[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:40 PM [32m    LOG[39m [38;5;3m[SchedulerService] [39m[32mRunning daily scheduler tasks (Checking for reminders & carry-forward)...[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:40 PM [32m    LOG[39m [38;5;3m[SchedulerService] [39m[32mDaily reminder check complete[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:50 PM [32m    LOG[39m [38;5;3m[SchedulerService] [39m[32mRunning daily scheduler tasks (Checking for reminders & carry-forward)...[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:03:50 PM [32m    LOG[39m [38;5;3m[SchedulerService] [39m[32mDaily reminder check complete[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:04:00 PM [32m    LOG[39m [38;5;3m[SchedulerService] [39m[32mRunning daily scheduler tasks (Checking for reminders & carry-forward)...[39m
+[32m[Nest] 3201  - [39m03/08/2026, 1:04:00 PM [32m    LOG[39m [38;5;3m[SchedulerService] [39m[32mDaily reminder check complete[39m
+[2J[3J[H[[90m1:05:13 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m1:05:14 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +16ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseCoreModule dependencies initialized[39m[38;5;3m +9ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSchedulerModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mImagesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmployeesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEmployeesController {/api/employees}:[39m[38;5;3m +2ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/upcoming-events, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/import-csv, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-bulk-email, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-reminders, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mImagesController {/api/images}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/download/:employeeId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3313  - [39m03/08/2026, 1:05:14 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +2ms[39m
+🚀 Backend running at http://localhost:3001
+[2J[3J[H[[90m1:05:15 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m1:05:16 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +16ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseCoreModule dependencies initialized[39m[38;5;3m +9ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSchedulerModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mImagesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmployeesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEmployeesController {/api/employees}:[39m[38;5;3m +2ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/upcoming-events, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/import-csv, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-bulk-email, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-reminders, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mImagesController {/api/images}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/download/:employeeId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3352  - [39m03/08/2026, 1:05:16 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +7ms[39m
+🚀 Backend running at http://localhost:3001
+(node:3352) [MONGOOSE] Warning: mongoose: the `new` option for `findOneAndUpdate()` and `findOneAndReplace()` is deprecated. Use `returnDocument: 'after'` instead.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[2J[3J[H[[90m1:15:20 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m1:15:21 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +15ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseCoreModule dependencies initialized[39m[38;5;3m +8ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSchedulerModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mImagesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmployeesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEmployeesController {/api/employees}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/upcoming-events, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/import-csv, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-bulk-email, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-reminders, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mImagesController {/api/images}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/download/:employeeId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3423  - [39m03/08/2026, 1:15:21 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +7ms[39m
+🚀 Backend running at http://localhost:3001
+[2J[3J[H[[90m1:15:22 PM[0m] File change detected. Starting incremental compilation...
+
+[96msrc/images/images.controller.ts[0m:[93m77[0m:[93m31[0m - [91merror[0m[90m TS2339: [0mProperty 'savePoster' does not exist on type 'ImagesService'.
+
+[7m77[0m     return this.imagesService.savePoster(employeeId, file);
+[7m  [0m [91m                              ~~~~~~~~~~[0m
+
+[[90m1:15:22 PM[0m] Found 1 error. Watching for file changes.
+
+[2J[3J[H[[90m1:15:37 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m1:15:37 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +16ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseCoreModule dependencies initialized[39m[38;5;3m +9ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSchedulerModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mImagesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmployeesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEmployeesController {/api/employees}:[39m[38;5;3m +2ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/upcoming-events, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, PUT} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/import-csv, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-bulk-email, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-reminders, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mImagesController {/api/images}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/download/:employeeId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload-poster/:employeeId, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3457  - [39m03/08/2026, 1:15:37 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +7ms[39m
+🚀 Backend running at http://localhost:3001
+(node:3457) [MONGOOSE] Warning: mongoose: the `new` option for `findOneAndUpdate()` and `findOneAndReplace()` is deprecated. Use `returnDocument: 'after'` instead.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[2J[3J[H[[90m1:24:00 PM[0m] File change detected. Starting incremental compilation...
+
+[96msrc/images/images.service.ts[0m:[93m66[0m:[93m18[0m - [91merror[0m[90m TS2551: [0mProperty 'finalPoster' does not exist on type 'Document<unknown, {}, EmployeeDocument, {}, DefaultSchemaOptions> & Employee & Document<ObjectId, any, any, Record<...>, {}> & Required<...> & { ...; } & { ...; }'. Did you mean 'finalPosters'?
+
+[7m66[0m     if (employee.finalPoster) {
+[7m  [0m [91m                 ~~~~~~~~~~~[0m
+
+  [96msrc/employees/employee.schema.ts[0m:[93m32[0m:[93m3[0m
+    [7m32[0m   finalPosters: Record<string, string>;
+    [7m  [0m [96m  ~~~~~~~~~~~~[0m
+    'finalPosters' is declared here.
+
+[96msrc/images/images.service.ts[0m:[93m67[0m:[93m63[0m - [91merror[0m[90m TS2551: [0mProperty 'finalPoster' does not exist on type 'Document<unknown, {}, EmployeeDocument, {}, DefaultSchemaOptions> & Employee & Document<ObjectId, any, any, Record<...>, {}> & Required<...> & { ...; } & { ...; }'. Did you mean 'finalPosters'?
+
+[7m67[0m       const oldPath = join(process.cwd(), 'uploads', employee.finalPoster);
+[7m  [0m [91m                                                              ~~~~~~~~~~~[0m
+
+  [96msrc/employees/employee.schema.ts[0m:[93m32[0m:[93m3[0m
+    [7m32[0m   finalPosters: Record<string, string>;
+    [7m  [0m [96m  ~~~~~~~~~~~~[0m
+    'finalPosters' is declared here.
+
+[[90m1:24:01 PM[0m] Found 2 errors. Watching for file changes.
+
+[2J[3J[H[[90m1:24:05 PM[0m] File change detected. Starting incremental compilation...
+
+[96msrc/images/images.controller.ts[0m:[93m78[0m:[93m64[0m - [91merror[0m[90m TS2554: [0mExpected 2 arguments, but got 3.
+
+[7m78[0m     return this.imagesService.savePoster(employeeId, occasion, file);
+[7m  [0m [91m                                                               ~~~~[0m
+
+[96msrc/images/images.service.ts[0m:[93m66[0m:[93m18[0m - [91merror[0m[90m TS2551: [0mProperty 'finalPoster' does not exist on type 'Document<unknown, {}, EmployeeDocument, {}, DefaultSchemaOptions> & Employee & Document<ObjectId, any, any, Record<...>, {}> & Required<...> & { ...; } & { ...; }'. Did you mean 'finalPosters'?
+
+[7m66[0m     if (employee.finalPoster) {
+[7m  [0m [91m                 ~~~~~~~~~~~[0m
+
+  [96msrc/employees/employee.schema.ts[0m:[93m32[0m:[93m3[0m
+    [7m32[0m   finalPosters: Record<string, string>;
+    [7m  [0m [96m  ~~~~~~~~~~~~[0m
+    'finalPosters' is declared here.
+
+[96msrc/images/images.service.ts[0m:[93m67[0m:[93m63[0m - [91merror[0m[90m TS2551: [0mProperty 'finalPoster' does not exist on type 'Document<unknown, {}, EmployeeDocument, {}, DefaultSchemaOptions> & Employee & Document<ObjectId, any, any, Record<...>, {}> & Required<...> & { ...; } & { ...; }'. Did you mean 'finalPosters'?
+
+[7m67[0m       const oldPath = join(process.cwd(), 'uploads', employee.finalPoster);
+[7m  [0m [91m                                                              ~~~~~~~~~~~[0m
+
+  [96msrc/employees/employee.schema.ts[0m:[93m32[0m:[93m3[0m
+    [7m32[0m   finalPosters: Record<string, string>;
+    [7m  [0m [96m  ~~~~~~~~~~~~[0m
+    'finalPosters' is declared here.
+
+[[90m1:24:05 PM[0m] Found 3 errors. Watching for file changes.
+
+[2J[3J[H[[90m1:24:06 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m1:24:06 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +16ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseCoreModule dependencies initialized[39m[38;5;3m +11ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSchedulerModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mImagesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmployeesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEmployeesController {/api/employees}:[39m[38;5;3m +2ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/upcoming-events, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/import-csv, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-bulk-email, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-reminders, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mImagesController {/api/images}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/download/:employeeId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload-poster/:employeeId/:occasion, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:06 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3588  - [39m03/08/2026, 1:24:07 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +6ms[39m
+🚀 Backend running at http://localhost:3001
+[2J[3J[H[[90m3:54:39 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m3:54:40 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +16ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseCoreModule dependencies initialized[39m[38;5;3m +8ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSchedulerModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mImagesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmployeesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEmployeesController {/api/employees}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/upcoming-events, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/import-csv, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-bulk-email, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-reminders, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mImagesController {/api/images}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/download/:employeeId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload-poster/:employeeId/:occasion, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/register, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5430  - [39m03/08/2026, 3:54:40 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +6ms[39m
+🚀 Backend running at http://localhost:3001
+[2J[3J[H[[90m4:00:27 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m4:00:27 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +16ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseCoreModule dependencies initialized[39m[38;5;3m +8ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +2ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSchedulerModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mImagesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmployeesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEmployeesController {/api/employees}:[39m[38;5;3m +2ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/upcoming-events, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, DELETE} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/import-csv, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-bulk-email, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-reminders, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mImagesController {/api/images}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/download/:employeeId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload-poster/:employeeId/:occasion, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +6ms[39m
+[31m[Nest] 5541  - [39m03/08/2026, 4:00:28 PM [31m  ERROR[39m [38;5;3m[NestApplication] [39m[31mError: listen EADDRINUSE: address already in use :::3001[39m[38;5;3m +1ms[39m
+node:net:1937
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1937:16)
+    at listenInCluster (node:net:1994:12)
+    at Server.listen (node:net:2099:7)
+    at ExpressAdapter.listen (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/@nestjs/platform-express/adapters/express-adapter.js:127:32)
+    at /Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/@nestjs/core/nest-application.js:188:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/@nestjs/core/nest-application.js:178:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async bootstrap (/Users/anmolsharma/Documents/Projects/Poster_app/backend/src/main.ts:28:3) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v22.14.0
+[2J[3J[H[[90m4:02:59 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m4:02:59 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +15ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseCoreModule dependencies initialized[39m[38;5;3m +8ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSchedulerModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mImagesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmployeesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEmployeesController {/api/employees}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/upcoming-events, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/import-csv, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-bulk-email, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-reminders, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mImagesController {/api/images}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/download/:employeeId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload-poster/:employeeId/:occasion, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +6ms[39m
+[31m[Nest] 5631  - [39m03/08/2026, 4:03:00 PM [31m  ERROR[39m [38;5;3m[NestApplication] [39m[31mError: listen EADDRINUSE: address already in use :::3001[39m[38;5;3m +1ms[39m
+node:net:1937
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1937:16)
+    at listenInCluster (node:net:1994:12)
+    at Server.listen (node:net:2099:7)
+    at ExpressAdapter.listen (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/@nestjs/platform-express/adapters/express-adapter.js:127:32)
+    at /Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/@nestjs/core/nest-application.js:188:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/@nestjs/core/nest-application.js:178:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async bootstrap (/Users/anmolsharma/Documents/Projects/Poster_app/backend/src/main.ts:28:3) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v22.14.0
+[2J[3J[H[[90m4:06:59 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m4:07:00 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +18ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseCoreModule dependencies initialized[39m[38;5;3m +9ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +2ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSchedulerModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mImagesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmployeesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEmployeesController {/api/employees}:[39m[38;5;3m +2ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/upcoming-events, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, PUT} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/import-csv, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-bulk-email, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-reminders, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mImagesController {/api/images}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/download/:employeeId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload-poster/:employeeId/:occasion, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5681  - [39m03/08/2026, 4:07:00 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +2ms[39m
+🚀 Backend running at http://localhost:3001
+[2J[3J[H[[90m4:07:01 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m4:07:02 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +15ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseCoreModule dependencies initialized[39m[38;5;3m +8ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSchedulerModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mImagesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmployeesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEmployeesController {/api/employees}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/upcoming-events, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/import-csv, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-bulk-email, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-reminders, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mImagesController {/api/images}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/download/:employeeId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload-poster/:employeeId/:occasion, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:02 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +6ms[39m
+🚀 Backend running at http://localhost:3001
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:10 PM [32m    LOG[39m [38;5;3m[SchedulerService] [39m[32mRunning daily scheduler tasks (Checking for reminders & carry-forward)...[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:15 PM [32m    LOG[39m [38;5;3m[SchedulerService] [39m[32mSent Birthday reminder to anmolllllll824@gmail.com[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:20 PM [32m    LOG[39m [38;5;3m[SchedulerService] [39m[32mRunning daily scheduler tasks (Checking for reminders & carry-forward)...[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:20 PM [32m    LOG[39m [38;5;3m[SchedulerService] [39m[32mSent Birthday reminder to hai@gamil.com[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:24 PM [32m    LOG[39m [38;5;3m[SchedulerService] [39m[32mSent Birthday reminder to anmolllllll824@gmail.com[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:24 PM [32m    LOG[39m [38;5;3m[SchedulerService] [39m[32mSent Anniversary reminder to hai@gamil.com[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:24 PM [32m    LOG[39m [38;5;3m[SchedulerService] [39m[32mDaily reminder check complete[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:29 PM [32m    LOG[39m [38;5;3m[SchedulerService] [39m[32mSent Birthday reminder to hai@gamil.com[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:30 PM [32m    LOG[39m [38;5;3m[SchedulerService] [39m[32mRunning daily scheduler tasks (Checking for reminders & carry-forward)...[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:33 PM [32m    LOG[39m [38;5;3m[SchedulerService] [39m[32mSent Anniversary reminder to hai@gamil.com[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:33 PM [32m    LOG[39m [38;5;3m[SchedulerService] [39m[32mDaily reminder check complete[39m
+[32m[Nest] 5718  - [39m03/08/2026, 4:07:34 PM [32m    LOG[39m [38;5;3m[SchedulerService] [39m[32mSent Birthday reminder to anmolllllll824@gmail.com[39m
+[2J[3J[H[[90m4:08:27 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m4:08:28 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:28 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +16ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:28 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseCoreModule dependencies initialized[39m[38;5;3m +9ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSchedulerModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mImagesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmployeesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEmployeesController {/api/employees}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, GET} route[39m[38;5;3m +2ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/upcoming-events, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, DELETE} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/import-csv, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-bulk-email, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-reminders, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mImagesController {/api/images}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/download/:employeeId, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload-poster/:employeeId/:occasion, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5802  - [39m03/08/2026, 4:08:29 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +8ms[39m
+🚀 Backend running at http://localhost:3001
+[2J[3J[H[[90m4:08:30 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m4:08:30 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +16ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseCoreModule dependencies initialized[39m[38;5;3m +9ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSchedulerModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mImagesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmployeesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEmployeesController {/api/employees}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/stats, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/upcoming-events, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/import-csv, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-bulk-email, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-reminders, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mImagesController {/api/images}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/download/:employeeId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload-poster/:employeeId/:occasion, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 5829  - [39m03/08/2026, 4:08:31 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +6ms[39m
+🚀 Backend running at http://localhost:3001
+[2J[3J[H[[90m5:18:22 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m5:18:22 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +15ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseCoreModule dependencies initialized[39m[38;5;3m +11ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSchedulerModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mImagesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmployeesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEmployeesController {/api/employees}:[39m[38;5;3m +2ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/upcoming-events, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, DELETE} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/import-csv, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-bulk-email, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-reminders, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mImagesController {/api/images}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/download/:employeeId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload-poster/:employeeId/:occasion, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/login, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 6158  - [39m03/08/2026, 5:18:22 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +6ms[39m
+🚀 Backend running at http://localhost:3001
+[2J[3J[H[[90m5:30:00 PM[0m] File change detected. Starting incremental compilation...
+
+[96msrc/employees/employees.service.ts[0m:[93m61[0m:[93m49[0m - [91merror[0m[90m TS2345: [0mArgument of type 'string' is not assignable to parameter of type 'Date'.
+
+[7m61[0m         const nextBday = this.getNextOccurrence(emp.birthday, today);
+[7m  [0m [91m                                                ~~~~~~~~~~~~[0m
+
+[96msrc/employees/employees.service.ts[0m:[93m75[0m:[93m48[0m - [91merror[0m[90m TS2345: [0mArgument of type 'string' is not assignable to parameter of type 'Date'.
+
+[7m75[0m         const nextAnn = this.getNextOccurrence(emp.joiningDate, today);
+[7m  [0m [91m                                               ~~~~~~~~~~~~~~~[0m
+
+[96msrc/employees/employees.service.ts[0m:[93m171[0m:[93m43[0m - [91merror[0m[90m TS2769: [0mNo overload matches this call.
+  The last overload gave the following error.
+    Argument of type '{ imageStatus: string; joiningDate?: Date | undefined; birthday?: Date | undefined; name: any; email: any; }' is not assignable to parameter of type '{ name?: StringQueryTypeCasting | undefined; email?: StringQueryTypeCasting | undefined; birthday?: StringQueryTypeCasting | undefined; ... 62 more ...; validateSync?: { ...; } | undefined; }'.
+      Types of property 'birthday' are incompatible.
+        Type 'Date | undefined' is not assignable to type 'StringQueryTypeCasting | undefined'.
+          Type 'Date' is not assignable to type 'StringQueryTypeCasting | undefined'.
+
+[7m171[0m           await this.employeeModel.create({
+[7m   [0m [91m                                          ~[0m
+[7m172[0m             name,
+[7m   [0m [91m~~~~~~~~~~~~~~~~~[0m
+[7m...[0m 
+[7m176[0m             imageStatus: 'notUploaded',
+[7m   [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m177[0m           });
+[7m   [0m [91m~~~~~~~~~~~[0m
+
+  [96mnode_modules/mongoose/types/models.d.ts[0m:[93m315[0m:[93m5[0m
+    [7m315[0m     create(...docs: Array<DeepPartial<ApplyBasicCreateCasting<Require_id<TRawDocType>>>>): Promise<THydratedDocumentType[]>;
+    [7m   [0m [96m    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+    The last overload is declared here.
+
+[96msrc/employees/employees.service.ts[0m:[93m226[0m:[93m45[0m - [91merror[0m[90m TS2345: [0mArgument of type 'string' is not assignable to parameter of type 'Date'.
+
+[7m226[0m         const next = this.getNextOccurrence(d, today);
+[7m   [0m [91m                                            ~[0m
+
+[96msrc/scheduler/scheduler.service.ts[0m:[93m37[0m:[93m9[0m - [91merror[0m[90m TS2345: [0mArgument of type 'string' is not assignable to parameter of type 'Date'.
+
+[7m37[0m         emp.birthday,
+[7m  [0m [91m        ~~~~~~~~~~~~[0m
+
+[96msrc/scheduler/scheduler.service.ts[0m:[93m44[0m:[93m9[0m - [91merror[0m[90m TS2345: [0mArgument of type 'string' is not assignable to parameter of type 'Date'.
+
+[7m44[0m         emp.joiningDate,
+[7m  [0m [91m        ~~~~~~~~~~~~~~~[0m
+
+[[90m5:30:01 PM[0m] Found 6 errors. Watching for file changes.
+
+[2J[3J[H[[90m5:30:02 PM[0m] File change detected. Starting incremental compilation...
+
+[96msrc/scheduler/scheduler.service.ts[0m:[93m37[0m:[93m9[0m - [91merror[0m[90m TS2345: [0mArgument of type 'string' is not assignable to parameter of type 'Date'.
+
+[7m37[0m         emp.birthday,
+[7m  [0m [91m        ~~~~~~~~~~~~[0m
+
+[96msrc/scheduler/scheduler.service.ts[0m:[93m44[0m:[93m9[0m - [91merror[0m[90m TS2345: [0mArgument of type 'string' is not assignable to parameter of type 'Date'.
+
+[7m44[0m         emp.joiningDate,
+[7m  [0m [91m        ~~~~~~~~~~~~~~~[0m
+
+[[90m5:30:02 PM[0m] Found 2 errors. Watching for file changes.
+
+[2J[3J[H[[90m5:30:23 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m5:30:24 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +15ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseCoreModule dependencies initialized[39m[38;5;3m +8ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSchedulerModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mImagesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmployeesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEmployeesController {/api/employees}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/upcoming-events, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/import-csv, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-bulk-email, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-reminders, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mImagesController {/api/images}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/download/:employeeId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload-poster/:employeeId/:occasion, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6329  - [39m03/08/2026, 5:30:25 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +6ms[39m
+🚀 Backend running at http://localhost:3001
+[2J[3J[H[[90m5:35:03 PM[0m] File change detected. Starting incremental compilation...
+
+[96msrc/employees/employees.service.ts[0m:[93m62[0m:[93m40[0m - [91merror[0m[90m TS2339: [0mProperty 'split' does not exist on type 'Date'.
+
+[7m62[0m         const [y, m, d] = emp.birthday.split('-').map(Number);
+[7m  [0m [91m                                       ~~~~~[0m
+
+[96msrc/employees/employees.service.ts[0m:[93m77[0m:[93m43[0m - [91merror[0m[90m TS2339: [0mProperty 'split' does not exist on type 'Date'.
+
+[7m77[0m         const [y, m, d] = emp.joiningDate.split('-').map(Number);
+[7m  [0m [91m                                          ~~~~~[0m
+
+[96msrc/employees/employees.service.ts[0m:[93m242[0m:[93m38[0m - [91merror[0m[90m TS2339: [0mProperty 'split' does not exist on type 'Date'.
+
+[7m242[0m         const [y, m, dayOfMonth] = d.split('-').map(Number);
+[7m   [0m [91m                                     ~~~~~[0m
+
+[96msrc/employees/employees.service.ts[0m:[93m270[0m:[93m40[0m - [91merror[0m[90m TS2339: [0mProperty 'split' does not exist on type 'Date'.
+
+[7m270[0m         const [y, m, d] = emp.birthday.split('-').map(Number);
+[7m   [0m [91m                                       ~~~~~[0m
+
+[96msrc/employees/employees.service.ts[0m:[93m277[0m:[93m43[0m - [91merror[0m[90m TS2339: [0mProperty 'split' does not exist on type 'Date'.
+
+[7m277[0m         const [y, m, d] = emp.joiningDate.split('-').map(Number);
+[7m   [0m [91m                                          ~~~~~[0m
+
+[96msrc/scheduler/scheduler.service.ts[0m:[93m37[0m:[93m9[0m - [91merror[0m[90m TS2345: [0mArgument of type 'Date' is not assignable to parameter of type 'string'.
+
+[7m37[0m         emp.birthday,
+[7m  [0m [91m        ~~~~~~~~~~~~[0m
+
+[96msrc/scheduler/scheduler.service.ts[0m:[93m44[0m:[93m9[0m - [91merror[0m[90m TS2345: [0mArgument of type 'Date' is not assignable to parameter of type 'string'.
+
+[7m44[0m         emp.joiningDate,
+[7m  [0m [91m        ~~~~~~~~~~~~~~~[0m
+
+[[90m5:35:04 PM[0m] Found 7 errors. Watching for file changes.
+
+[2J[3J[H[[90m5:35:05 PM[0m] File change detected. Starting incremental compilation...
+
+[96msrc/scheduler/scheduler.service.ts[0m:[93m37[0m:[93m9[0m - [91merror[0m[90m TS2345: [0mArgument of type 'Date' is not assignable to parameter of type 'string'.
+
+[7m37[0m         emp.birthday,
+[7m  [0m [91m        ~~~~~~~~~~~~[0m
+
+[96msrc/scheduler/scheduler.service.ts[0m:[93m44[0m:[93m9[0m - [91merror[0m[90m TS2345: [0mArgument of type 'Date' is not assignable to parameter of type 'string'.
+
+[7m44[0m         emp.joiningDate,
+[7m  [0m [91m        ~~~~~~~~~~~~~~~[0m
+
+[[90m5:35:05 PM[0m] Found 2 errors. Watching for file changes.
+
+[2J[3J[H[[90m5:35:08 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m5:35:08 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +16ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseCoreModule dependencies initialized[39m[38;5;3m +8ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSchedulerModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mImagesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmployeesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEmployeesController {/api/employees}:[39m[38;5;3m +2ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/upcoming-events, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, PUT} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/import-csv, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-bulk-email, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-reminders, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mImagesController {/api/images}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/download/:employeeId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload-poster/:employeeId/:occasion, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +6ms[39m
+[31m[Nest] 6449  - [39m03/08/2026, 5:35:09 PM [31m  ERROR[39m [38;5;3m[NestApplication] [39m[31mError: listen EADDRINUSE: address already in use :::3001[39m[38;5;3m +1ms[39m
+node:net:1937
+    const ex = new UVExceptionWithHostPort(err, 'listen', address, port);
+               ^
+
+Error: listen EADDRINUSE: address already in use :::3001
+    at Server.setupListenHandle [as _listen2] (node:net:1937:16)
+    at listenInCluster (node:net:1994:12)
+    at Server.listen (node:net:2099:7)
+    at ExpressAdapter.listen (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/@nestjs/platform-express/adapters/express-adapter.js:127:32)
+    at /Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/@nestjs/core/nest-application.js:188:30
+    at new Promise (<anonymous>)
+    at NestApplication.listen (/Users/anmolsharma/Documents/Projects/Poster_app/backend/node_modules/@nestjs/core/nest-application.js:178:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async bootstrap (/Users/anmolsharma/Documents/Projects/Poster_app/backend/src/main.ts:28:3) {
+  code: 'EADDRINUSE',
+  errno: -48,
+  syscall: 'listen',
+  address: '::',
+  port: 3001
+}
+
+Node.js v22.14.0
+[2J[3J[H[[90m5:37:58 PM[0m] File change detected. Starting incremental compilation...
+
+[96msrc/employees/employees.service.ts[0m:[93m163[0m:[93m32[0m - [91merror[0m[90m TS2304: [0mCannot find name 'parseDateHelper'.
+
+[7m163[0m         const parsedBirthday = parseDateHelper(birthday);
+[7m   [0m [91m                               ~~~~~~~~~~~~~~~[0m
+
+[96msrc/employees/employees.service.ts[0m:[93m164[0m:[93m35[0m - [91merror[0m[90m TS2304: [0mCannot find name 'parseDateHelper'.
+
+[7m164[0m         const parsedJoiningDate = parseDateHelper(joiningDate);
+[7m   [0m [91m                                  ~~~~~~~~~~~~~~~[0m
+
+[[90m5:37:59 PM[0m] Found 2 errors. Watching for file changes.
+
+[2J[3J[H[[90m5:38:01 PM[0m] File change detected. Starting incremental compilation...
+
+[96msrc/employees/employees.service.ts[0m:[93m165[0m:[93m32[0m - [91merror[0m[90m TS2304: [0mCannot find name 'parseDateHelper'.
+
+[7m165[0m         const parsedBirthday = parseDateHelper(birthday);
+[7m   [0m [91m                               ~~~~~~~~~~~~~~~[0m
+
+[96msrc/employees/employees.service.ts[0m:[93m166[0m:[93m35[0m - [91merror[0m[90m TS2304: [0mCannot find name 'parseDateHelper'.
+
+[7m166[0m         const parsedJoiningDate = parseDateHelper(joiningDate);
+[7m   [0m [91m                                  ~~~~~~~~~~~~~~~[0m
+
+[[90m5:38:01 PM[0m] Found 2 errors. Watching for file changes.
+
+[2J[3J[H[[90m5:38:02 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m5:38:02 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +16ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseCoreModule dependencies initialized[39m[38;5;3m +10ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSchedulerModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mImagesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmployeesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEmployeesController {/api/employees}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/upcoming-events, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/import-csv, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-bulk-email, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-reminders, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mImagesController {/api/images}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/download/:employeeId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload-poster/:employeeId/:occasion, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6480  - [39m03/08/2026, 5:38:03 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +7ms[39m
+🚀 Backend running at http://localhost:3001
+[2J[3J[H[[90m5:39:07 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m5:39:07 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +15ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseCoreModule dependencies initialized[39m[38;5;3m +8ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSchedulerModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mImagesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmployeesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEmployeesController {/api/employees}:[39m[38;5;3m +2ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/upcoming-events, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, PUT} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/import-csv, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-bulk-email, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-reminders, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mImagesController {/api/images}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/download/:employeeId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload-poster/:employeeId/:occasion, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6595  - [39m03/08/2026, 5:39:07 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +5ms[39m
+🚀 Backend running at http://localhost:3001
+[2J[3J[H[[90m5:39:08 PM[0m] File change detected. Starting incremental compilation...
+
+[96msrc/employees/employees.service.ts[0m:[93m165[0m:[93m32[0m - [91merror[0m[90m TS2304: [0mCannot find name 'parseDateHelper'.
+
+[7m165[0m         const parsedBirthday = parseDateHelper(birthday);
+[7m   [0m [91m                               ~~~~~~~~~~~~~~~[0m
+
+[96msrc/employees/employees.service.ts[0m:[93m166[0m:[93m35[0m - [91merror[0m[90m TS2304: [0mCannot find name 'parseDateHelper'.
+
+[7m166[0m         const parsedJoiningDate = parseDateHelper(joiningDate);
+[7m   [0m [91m                                  ~~~~~~~~~~~~~~~[0m
+
+[[90m5:39:08 PM[0m] Found 2 errors. Watching for file changes.
+
+[2J[3J[H[[90m5:39:10 PM[0m] File change detected. Starting incremental compilation...
+
+[[90m5:39:11 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +22ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmailModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mDiscoveryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mScheduleModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseCoreModule dependencies initialized[39m[38;5;3m +15ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMongooseModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mSchedulerModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mImagesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmployeesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEmployeesController {/api/employees}:[39m[38;5;3m +2ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, GET} route[39m[38;5;3m +2ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/upcoming-events, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, PUT} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/import-csv, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-bulk-email, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/employees/send-reminders, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/verify, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mImagesController {/api/images}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/download/:employeeId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/images/upload-poster/:employeeId/:occasion, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUsersController {/api/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/users/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 6627  - [39m03/08/2026, 5:39:11 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +8ms[39m
+🚀 Backend running at http://localhost:3001
